@@ -1,5 +1,3 @@
-# Create Transaction
-
 Create a transaction to start the payment request process with the product/service, value, quantity, etc.
 
 This transaction will initially have the status of `new`. This transaction will only have its status changed when the integrator sets its form of payment.
