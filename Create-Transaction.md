@@ -14,14 +14,31 @@ To retrieve the transaction reference code we used the `getTransactionReferenceC
 
 Returns: Omnipay\Gerencianet\Message\Response
 
-## Params
+## Parameters
 
-Optional list of items
+Hierarchical structure of parameters that can be used:
 
-- Item
-    - name
-    - quantity
-    - price
+```
+├── items
+│   ├── name
+│   ├── quantity
+│   └── price
+├── shippings
+│   ├── name
+│   └── value
+│   └── payee_code
+└── metadata
+    └── custom_id
+    └── notification_url
+```
+
+Parameters that can be used to create a transaction
+
+| Attribute | Description | Required | Type |
+|-----------|-------------------------------------------------------------------------------------------------------------|----------|------------|
+| items | Item being sold. The same transaction can have unlimited items. | Yes | Array List |
+| shippings | Determines the shipping value(s) of a transaction. The same transaction can have unlimited shipping values. | No | Array List |
+| metadata | Defines transaction-specific data. | No | Array |
 
 ## Example
 
